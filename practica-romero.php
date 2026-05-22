@@ -3,7 +3,7 @@
 /**
  * Script de práctica phpDocumentor
  *
- * @author Juan García
+ * @author Alicia Romero
  * @version 1.0
  */
 
